@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/space_lg">
+
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/ic_launcher_foreground" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_md"
+        android:text="@string/app_name"
+        android:textColor="@color/t1"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_sm"
+        android:text="Connexion etudiant"
+        android:textColor="@color/t2"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/inputEmail"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="@dimen/space_xl"
+        android:background="@drawable/bg_search"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="@dimen/space_md"
+        android:textColor="@color/t1"
+        android:textColorHint="@color/t3" />
+
+    <EditText
+        android:id="@+id/inputPassword"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="@dimen/space_md"
+        android:background="@drawable/bg_search"
+        android:hint="Mot de passe"
+        android:inputType="textPassword"
+        android:paddingHorizontal="@dimen/space_md"
+        android:textColor="@color/t1"
+        android:textColorHint="@color/t3" />
+
+    <Button
+        android:id="@+id/buttonLogin"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="@dimen/space_lg"
+        android:background="@drawable/bg_gradient_action"
+        android:text="Se connecter"
+        android:textColor="@color/t1" />
+
+</LinearLayout>

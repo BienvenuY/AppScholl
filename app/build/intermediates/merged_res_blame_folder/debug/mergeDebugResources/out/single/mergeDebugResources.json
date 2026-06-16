@@ -1,0 +1,274 @@
+[
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_simulate_grade_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_simulate_grade_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_notifications.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_messages.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_messages.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_schedule_slot.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_schedule_slot.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_notes_tab_selected.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_notes_tab_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_tab_inactive.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_tab_inactive.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable-nodpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_avatar_ring.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_avatar_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_tab_active.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_tab_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_ai.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_ai.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_tag_ice.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_tag_ice.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_stage_checklist.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_stage_checklist.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_suggestion_banner.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_suggestion_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_alert_risk.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_alert_risk.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_badge_notification.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_badge_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_message_thread.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_message_thread.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_surface_card.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_surface_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_progress_module.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\progress_module.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_stage_proposals.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_stage_proposals.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_ic_launcher_legacy.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\ic_launcher_legacy.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_absence_tile.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_absence_tile.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_ai_chart_column.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_ai_chart_column.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_reclamation_form.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_reclamation_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_simulate_average.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_simulate_average.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_badge_message_alert.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_badge_message_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_university_proposal_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_university_proposal_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_bottom_nav.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_schedule_day.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_schedule_day.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_notes.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_progress_risk.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\progress_risk.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_ai_ring.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_ai_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_stage_proposal_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_stage_proposal_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_notes_tab_idle.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_notes_tab_idle.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_university_proposals.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_university_proposals.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_ai_risk_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_ai_risk_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_gradient_action.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_gradient_action.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_tag_mint.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_tag_mint.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_message_detail.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_message_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_message_icon_round.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_message_icon_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_ai_action_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_ai_action_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_module_dashboard.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_module_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_suggestion_row.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_suggestion_row.xml"
+    },
+    {
+        "merged": "com.nexstudy.app-debug-28:/layout_activity_profile.xml.flat",
+        "source": "com.nexstudy.app-main-30:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_note_module.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_note_module.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_absence_card.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_absence_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_dialog_suggestion_form.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\dialog_suggestion_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_widget_bottom_nav.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\widget_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_tag_purple.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_tag_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_item_notification.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\drawable_dot_nav_active.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\drawable\\dot_nav_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-debug-28:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bienv\\.gradle\\daemon\\9.0-milestone-1\\com.nexstudy.app-main-30:\\mipmap-xhdpi\\ic_launcher.png"
+    }
+]

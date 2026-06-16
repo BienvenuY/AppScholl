@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ai">#7C6FFF</color>
+    <color name="ai2">#9F94FF</color>
+    <color name="banner_suggest_stroke">#66FFB020</color>
+    <color name="bg">#05060F</color>
+    <color name="fire">#FF4D6D</color>
+    <color name="ice">#38BDF8</color>
+    <color name="message_icon_bg">#331A1D32</color>
+    <color name="mint">#00E5A0</color>
+    <color name="notes_tab_sel_fill">#1E1A33</color>
+    <color name="s1">#0A0C1A</color>
+    <color name="s2">#0F1121</color>
+    <color name="s3">#141729</color>
+    <color name="s4">#1A1D32</color>
+    <color name="sun">#FFB020</color>
+    <color name="t1">#F8FAFF</color>
+    <color name="t2">#A6F8FAFF</color>
+    <color name="t3">#61F8FAFF</color>
+    <style name="Theme.NexStudy" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ai</item>
+        <item name="colorPrimaryDark">@color/ai</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

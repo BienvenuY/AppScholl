@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme clair (mode nuit desactive) -->
+    <color name="bg">#F4F6FC</color>
+    <color name="s1">#FFFFFF</color>
+    <color name="s2">#E8ECF5</color>
+    <color name="s3">#DCE2F0</color>
+    <color name="s4">#CFD8EA</color>
+
+    <color name="ai">#5B4FD6</color>
+    <color name="ai2">#6B5FFF</color>
+    <color name="mint">#009B6A</color>
+    <color name="fire">#D63A5C</color>
+    <color name="sun">#C98500</color>
+    <color name="ice">#0B8EC8</color>
+
+    <color name="t1">#12152A</color>
+    <color name="t2">#CC3D4458</color>
+    <color name="t3">#993D4458</color>
+
+    <color name="notes_tab_sel_fill">#EBE7FF</color>
+    <color name="banner_suggest_stroke">#99FFB020</color>
+    <color name="message_icon_bg">#1A5B4FD6</color>
+</resources>

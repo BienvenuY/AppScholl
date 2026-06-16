@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/space_sm"
+    android:layout_weight="1"
+    android:background="@drawable/bg_surface_card"
+    android:orientation="vertical"
+    android:padding="@dimen/space_md">
+
+    <TextView
+        android:id="@+id/textAbsenceModule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Programmation Mobile"
+        android:textColor="@color/t1"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/textAbsenceHours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xs"
+        android:fontFamily="monospace"
+        android:text="6h / 18h"
+        android:textColor="@color/sun"
+        android:textSize="13sp" />
+
+    <ProgressBar
+        android:id="@+id/progressAbsence"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="@dimen/space_sm"
+        android:max="100"
+        android:progress="33"
+        android:progressDrawable="@drawable/progress_module" />
+
+</LinearLayout>

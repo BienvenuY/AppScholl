@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_md"
+    android:background="@drawable/bg_surface_card"
+    android:orientation="vertical"
+    android:padding="@dimen/space_md">
+
+    <TextView
+        android:id="@+id/textAbsenceShort"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:letterSpacing="0.06"
+        android:textAllCaps="true"
+        android:textColor="@color/t3"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/textAbsenceCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_sm"
+        android:fontFamily="sans-serif-black"
+        android:textSize="36sp" />
+
+    <TextView
+        android:id="@+id/textAbsenceMax"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/t3"
+        android:textSize="11sp" />
+
+    <ProgressBar
+        android:id="@+id/progressAbsence"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="@dimen/space_md"
+        android:max="100"
+        android:progress="0"
+        android:progressDrawable="@drawable/progress_risk" />
+</LinearLayout>

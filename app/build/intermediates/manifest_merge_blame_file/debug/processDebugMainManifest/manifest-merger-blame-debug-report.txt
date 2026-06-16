@@ -1,0 +1,190 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nexstudy"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+12-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:5:5-72
+12-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:5:22-69
+13
+14    <!-- suppress DeprecatedClassUsageInspection -->
+15    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+15-->[androidx.biometric:biometric:1.1.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\cc5eaffea58c6250e294cf4a1b5afd21\transformed\biometric-1.1.0\AndroidManifest.xml:27:5-74
+15-->[androidx.biometric:biometric:1.1.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\cc5eaffea58c6250e294cf4a1b5afd21\transformed\biometric-1.1.0\AndroidManifest.xml:27:22-71
+16
+17    <permission
+17-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+18        android:name="com.nexstudy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.nexstudy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:7:5-49:19
+24        android:name="com.nexstudy.NexStudyApplication"
+24-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:8:9-56
+25        android:allowBackup="true"
+25-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:9:9-35
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.13.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\c9d5f6296aaee531c8dba82dc5a567fd\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:10:9-43
+30        android:label="@string/app_name"
+30-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:12:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:11:9-54
+32        android:supportsRtl="true"
+32-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:13:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.NexStudy"
+34-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:14:9-46
+35        android:usesCleartextTraffic="true" >
+35-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:15:9-44
+36        <activity
+36-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:17:9-19:40
+37            android:name="com.nexstudy.controller.NotificationDetailController"
+37-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:18:13-80
+38            android:exported="false" />
+38-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:19:13-37
+39        <activity
+39-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:20:9-22:40
+40            android:name="com.nexstudy.controller.NotificationListController"
+40-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:21:13-78
+41            android:exported="false" />
+41-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:22:13-37
+42        <activity
+42-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:23:9-25:40
+43            android:name="com.nexstudy.controller.ProfileController"
+43-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:24:13-69
+44            android:exported="false" />
+44-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:25:13-37
+45        <activity
+45-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:26:9-28:40
+46            android:name="com.nexstudy.controller.MessageDetailController"
+46-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:27:13-75
+47            android:exported="false" />
+47-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:28:13-37
+48        <activity
+48-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:29:9-31:40
+49            android:name="com.nexstudy.controller.MessageController"
+49-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:30:13-69
+50            android:exported="false" />
+50-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:31:13-37
+51        <activity
+51-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:32:9-34:40
+52            android:name="com.nexstudy.controller.NotesController"
+52-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:33:13-67
+53            android:exported="false" />
+53-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:34:13-37
+54        <activity
+54-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:35:9-37:40
+55            android:name="com.nexstudy.controller.DashboardController"
+55-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:36:13-71
+56            android:exported="false" />
+56-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:37:13-37
+57        <activity
+57-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:38:9-40:40
+58            android:name="com.nexstudy.controller.AiController"
+58-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:39:13-64
+59            android:exported="false" />
+59-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:40:13-37
+60        <activity
+60-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:41:9-48:20
+61            android:name="com.nexstudy.controller.LoginController"
+61-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:42:13-67
+62            android:exported="true" >
+62-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:43:13-36
+63            <intent-filter>
+63-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:44:13-47:29
+64                <action android:name="android.intent.action.MAIN" />
+64-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:45:17-69
+64-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:45:25-66
+65
+66                <category android:name="android.intent.category.LAUNCHER" />
+66-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:46:17-77
+66-->D:\Code\AppScholl\app\src\main\AndroidManifest.xml:46:27-74
+67            </intent-filter>
+68        </activity>
+69
+70        <provider
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+71            android:name="androidx.startup.InitializationProvider"
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+72            android:authorities="com.nexstudy.androidx-startup"
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+73            android:exported="false" >
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+74            <meta-data
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+76                android:value="androidx.startup" />
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\35f16eccdfcd417c8f7abcb79f0f818d\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+77            <meta-data
+77-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\e79bb9e9b1ce9551a255ac050ce71e96\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+78                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+78-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\e79bb9e9b1ce9551a255ac050ce71e96\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+79                android:value="androidx.startup" />
+79-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\e79bb9e9b1ce9551a255ac050ce71e96\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+80            <meta-data
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+82                android:value="androidx.startup" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+83        </provider>
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bienv\.gradle\caches\9.0-milestone-1\transforms\1ffa3b837566a159af9aff234db3c4a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/space_lg">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dialog_reclamation_title"
+        android:textColor="@color/t1"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_sm"
+        android:text="@string/dialog_reclamation_hint"
+        android:textColor="@color/t2"
+        android:textSize="13sp" />
+
+    <Spinner
+        android:id="@+id/spinnerReclamationModule"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="@dimen/space_md"
+        android:background="@drawable/bg_search"
+        android:padding="@dimen/space_sm" />
+
+    <EditText
+        android:id="@+id/editReclamationMessage"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:layout_marginTop="@dimen/space_sm"
+        android:background="@drawable/bg_search"
+        android:gravity="top"
+        android:hint="@string/dialog_reclamation_message_hint"
+        android:inputType="textMultiLine|textCapSentences"
+        android:padding="@dimen/space_md"
+        android:textColor="@color/t1"
+        android:textColorHint="@color/t3" />
+</LinearLayout>
